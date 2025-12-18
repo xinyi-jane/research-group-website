@@ -5,18 +5,18 @@
 }
 
 :root {
-    --primary-color: #2563eb;
-    --primary-light: #3b82f6;
-    --primary-dark: #1e40af;
-    --secondary-color: #10b981;
-    --background: #f8fafc;
+    --primary-color: #2d8659;
+    --primary-light: #4a9d73;
+    --primary-dark: #1f5d3f;
+    --secondary-color: #5cb88a;
+    --background: #f0f9f5;
     --surface: #ffffff;
     --text-primary: #1e293b;
-    --text-secondary: #64748b;
-    --border-color: #e2e8f0;
-    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --text-secondary: #4a6b5c;
+    --border-color: #c8e6d5;
+    --shadow-sm: 0 1px 2px 0 rgba(45, 134, 89, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(45, 134, 89, 0.15);
+    --shadow-lg: 0 10px 15px -3px rgba(45, 134, 89, 0.2);
 }
 
 body {
@@ -74,6 +74,10 @@ body {
 }
 
 .nav-link.active::after {
+    background: var(--primary-color);
+}
+
+.nav-link.active::after {
     content: '';
     position: absolute;
     bottom: -1.5rem;
@@ -96,7 +100,7 @@ body {
 .hero {
     text-align: center;
     padding: 4rem 0;
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     color: white;
     border-radius: 16px;
     margin-bottom: 3rem;
@@ -326,6 +330,10 @@ body {
     border-color: var(--primary-color);
 }
 
+.filter-btn:hover {
+    background: var(--primary-light);
+}
+
 .publications-list {
     display: flex;
     flex-direction: column;
@@ -382,6 +390,10 @@ body {
     margin-bottom: 1rem;
 }
 
+.pub-year {
+    background: var(--primary-color);
+}
+
 .pub-tags {
     display: flex;
     gap: 0.5rem;
@@ -407,6 +419,10 @@ body {
     text-decoration: none;
     font-weight: 500;
     font-size: 0.875rem;
+}
+
+.pub-link:hover {
+    color: var(--primary-dark);
 }
 
 .pub-link:hover {
@@ -443,7 +459,7 @@ body {
     justify-content: center;
     min-width: 80px;
     padding: 1rem;
-    background: var(--primary-color);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     color: white;
     border-radius: 12px;
     text-align: center;
